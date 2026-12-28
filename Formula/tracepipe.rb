@@ -5,13 +5,13 @@
 class Tracepipe < Formula
   desc "Trace-first terminal explorer for piped JSON logs"
   homepage "https://github.com/aminshahid573/tracepipe"
-  version "1.2.0"
+  version "1.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/aminshahid573/tracepipe/releases/download/v1.2.0/tracepipe_1.2.0_darwin_amd64.tar.gz"
-      sha256 "6cc8edf58a0b4e52b73085a61054cd0497db70129a2cc59d3a3ed45604e47aff"
+      url "https://github.com/aminshahid573/tracepipe/releases/download/v1.3.0/tracepipe_1.3.0_darwin_amd64.tar.gz"
+      sha256 "135b85bdef2ad011c38ffde7286c54168797fc0e53755b82b332c89b61cbece8"
 
       define_method(:install) do
         bin.install "tracepipe"
@@ -19,8 +19,8 @@ class Tracepipe < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/aminshahid573/tracepipe/releases/download/v1.2.0/tracepipe_1.2.0_darwin_arm64.tar.gz"
-      sha256 "9bbd36659c8b14e2e652b7ffee8f75ea4957f9c830ea5d4db01a393834ce72d2"
+      url "https://github.com/aminshahid573/tracepipe/releases/download/v1.3.0/tracepipe_1.3.0_darwin_arm64.tar.gz"
+      sha256 "c4b2277aee7b48d910850d4002fba35840c20bfb65cfd5fccc555fffe060ff7b"
 
       define_method(:install) do
         bin.install "tracepipe"
@@ -31,16 +31,16 @@ class Tracepipe < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aminshahid573/tracepipe/releases/download/v1.2.0/tracepipe_1.2.0_linux_amd64.tar.gz"
-      sha256 "475462e8bbac92f1ab99346d279ce2f16f9ac301b0f484b944b5343ce98bee80"
+      url "https://github.com/aminshahid573/tracepipe/releases/download/v1.3.0/tracepipe_1.3.0_linux_amd64.tar.gz"
+      sha256 "a35fb719eaada7359d7a44a1b4ddb1623ae3ef8c1ea919e2ebd263544e4dcb6f"
       define_method(:install) do
         bin.install "tracepipe"
         generate_completions_from_executable(bin/"tracepipe", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aminshahid573/tracepipe/releases/download/v1.2.0/tracepipe_1.2.0_linux_arm64.tar.gz"
-      sha256 "0b7ae70c86bc75ecc79ee51c0d1d1a36e2230e317f9fd09a7e70d925bece2305"
+      url "https://github.com/aminshahid573/tracepipe/releases/download/v1.3.0/tracepipe_1.3.0_linux_arm64.tar.gz"
+      sha256 "ac0c0589910e90f8bb0538ea28fc4fa7fd75de0b8a21e4cc378d36161156a116"
       define_method(:install) do
         bin.install "tracepipe"
         generate_completions_from_executable(bin/"tracepipe", "completion")
